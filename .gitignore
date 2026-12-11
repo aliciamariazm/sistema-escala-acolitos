@@ -1,0 +1,10 @@
+# Gerado pela compilação
+target/
+bin/
+*.class
+
+# Configuração local da IDE
+.classpath
+.project
+.settings/
+nb-configuration.xml
