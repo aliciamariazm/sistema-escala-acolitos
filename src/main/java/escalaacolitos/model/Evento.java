@@ -5,6 +5,7 @@
 package escalaacolitos.model;
 import java.time.LocalDate;
 import java.time.LocalTime;
+import java.time.format.DateTimeFormatter;
 
 /**
  *
@@ -84,6 +85,10 @@ public class Evento implements Entidade{
 
     @Override
     public String toString(){
-        return descricao + " - " + data_evento + " " + hora_evento;
+        if (data_evento == null || hora_evento == null) {
+            return descricao;
+        }
+        return descricao + " - " + data_evento.format(DateTimeFormatter.ofPattern("dd/MM/yyyy"))
+                + " " + hora_evento.format(DateTimeFormatter.ofPattern("HH:mm"));
     }
 }
