@@ -1,3 +1,11 @@
 [Número de registros]
-0
+2
 [Registros]
+0
+Comunidade São José
+Rua das Flores, 120
+Centro
+1
+Comunidade Santa Rita
+Avenida Brasil, 45
+Jardim Primavera
