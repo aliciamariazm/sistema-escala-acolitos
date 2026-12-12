@@ -16,7 +16,22 @@ public class Evento implements Entidade{
     private String descricao;
     private LocalDate data_evento;
     private LocalTime hora_evento;
+    private Comunidade comunidade;
     
+    public Evento(int id_evento, String celebrante, String descricao, LocalDate data_evento, LocalTime hora_evento, Comunidade comunidade){
+        this.id_evento = id_evento;
+        this.celebrante = celebrante;
+        this.descricao = descricao;
+        this.data_evento = data_evento;
+        this.hora_evento = hora_evento;
+        this.comunidade = comunidade;
+    }
+    
+    public Evento(int id_evento){
+        this.id_evento = id_evento;
+        descricao = "";
+    }
+
     @Override
     public int getId(){
         return id_evento;
@@ -57,5 +72,18 @@ public class Evento implements Entidade{
     
     public void setHoraEvento(LocalTime hora_evento){
         this.hora_evento = hora_evento;
+    }
+    
+    public Comunidade getComunidade(){
+        return comunidade;
+    }
+    
+    public void setComunidade(Comunidade comunidade){
+        this.comunidade = comunidade;
+    }
+
+    @Override
+    public String toString(){
+        return descricao + " - " + data_evento + " " + hora_evento;
     }
 }

@@ -14,6 +14,16 @@ public class Escala implements Entidade {
     private Month mes;
     private Year ano;
     
+    public Escala(int id_escala, Month mes, Year ano){
+        this.id_escala = id_escala;
+        this.mes = mes;
+        this.ano = ano;
+    }
+    
+    public Escala(int id_escala){
+        this.id_escala = id_escala;
+    }
+
     @Override
     public int getId(){
         return id_escala;
@@ -38,5 +48,13 @@ public class Escala implements Entidade {
     
     public void setAno(Year ano){
         this.ano = ano;
+    }
+
+    @Override
+    public String toString(){
+        if (mes == null || ano == null) {
+            return "";
+        }
+        return String.format("%02d/%d", mes.getValue(), ano.getValue());
     }
 }

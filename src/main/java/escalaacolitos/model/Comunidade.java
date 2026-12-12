@@ -13,7 +13,24 @@ public class Comunidade implements Entidade{
     private String nome_comunidade;
     private String rua;
     private String bairro;
+        
+    public Comunidade(int id_comunidade, String nome_comunidade, String rua, String bairro){
+        this.id_comunidade = id_comunidade;
+        this.nome_comunidade = nome_comunidade;
+        this.rua = rua;
+        this.bairro = bairro;
+    }
     
+    public Comunidade(int id_comunidade, String nome_comunidade) {
+        this.id_comunidade = id_comunidade;
+        this.nome_comunidade = nome_comunidade;
+    }
+    
+    public Comunidade(int id_comunidade) {
+        this.id_comunidade = id_comunidade;
+        nome_comunidade = "";
+    }
+
     @Override
     public void setId(int id_comunidade){
         this.id_comunidade = id_comunidade;
@@ -46,5 +63,10 @@ public class Comunidade implements Entidade{
     
     public void setBairro(String bairro){
         this.bairro = bairro;
+    }
+
+    @Override
+    public String toString(){
+        return nome_comunidade;
     }
 }

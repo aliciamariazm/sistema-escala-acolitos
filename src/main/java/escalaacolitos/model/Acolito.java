@@ -14,10 +14,17 @@ public class Acolito implements Entidade {
     private LocalDate dataNasc;
     
     /*MÉTODOS CONSTRUTORES*/
- 
-    
-    
-    
+    public Acolito(int id_acolito, String nome_acolito, LocalDate dataNasc){
+        this.id_acolito = id_acolito;
+        this.nome_acolito = nome_acolito;
+        this.dataNasc = dataNasc;
+    }
+      
+    public Acolito(int id_acolito){
+        this.id_acolito = id_acolito;
+        nome_acolito = "";
+    }
+
     /*GETTERS E SETTERS*/
     @Override
     public int getId(){
@@ -44,4 +51,10 @@ public class Acolito implements Entidade {
     public LocalDate getDataNasc(){
         return dataNasc;
     }
+
+    @Override
+    public String toString(){
+        return nome_acolito;
+    }
+    
 }
