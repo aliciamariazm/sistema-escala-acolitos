@@ -1,5 +1,5 @@
 [Número de registros]
-3
+5
 [Registros]
 0
 0
@@ -16,3 +16,13 @@ Turiferário
 1
 2
 Cruciferário
+3
+0
+2
+3
+Cerimoniário
+4
+0
+2
+1
+Cerimoniário
