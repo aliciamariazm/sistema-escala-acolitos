@@ -1,6 +1,6 @@
 package escalaacolitos;
 
-import escalaacolitos.view.JanelaPrincipal;
+import escalaacolitos.view.FrameTabelaItemEscala;
 import java.awt.EventQueue;
 import javax.swing.UIManager;
 
@@ -21,6 +21,6 @@ public class Main {
     } catch (ReflectiveOperationException | javax.swing.UnsupportedLookAndFeelException ex) {
       // segue com a aparência padrão
     }
-    EventQueue.invokeLater(() -> new JanelaPrincipal().setVisible(true));
+    EventQueue.invokeLater(() -> new FrameTabelaItemEscala().setVisible(true));
   }
 }
